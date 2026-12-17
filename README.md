@@ -1,2 +1,1 @@
-# trustcart_web
-Frontend for Trustcart: mobile-first buyer storefront and seller dashboard. React, TypeScript.
+The web app for Trustcart. Buyers browse a store, add to cart, pay with Paystack and track their order through a private link, with no account needed. Sellers manage their store, products, variants and stock, orders and payouts from a dashboard. Built mobile-first.
